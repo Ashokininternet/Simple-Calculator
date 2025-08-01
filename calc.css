@@ -1,0 +1,22 @@
+.fool {
+    width: 500px;
+    height: 300px;
+    width: 8%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 50px 50px 50px;
+    border-width: 20px;
+    border-color: cadetblue;
+    border-style: groove;
+}
+
+.text {
+    color: cadetblue;
+    place-items: center;
+}
+
+.ans-display {
+    place-items: center;
+    display: grid;
+    color: rgb(255, 0, 0);
+}
